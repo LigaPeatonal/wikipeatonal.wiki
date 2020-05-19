@@ -1,1 +1,1 @@
-Welcome to the wikipeatonal wiki!
+Inicio de la wikipeatonal!
